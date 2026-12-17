@@ -27,11 +27,11 @@
 <section id="hero">
     <p class="hero-eyebrow">Backend Software Engineer · Parkersburg, WV</p>
     <h1>Jacob<br><em>Stone</em></h1>
-    <p class="hero-sub">Backend-focused engineer with 1.5+ years building enterprise-scale systems — C#, ASP.NET Core, SQL, Docker & Azure.</p>
+    <p class="hero-sub">Backend engineer with 2+ years building enterprise-scale systems. Currently building .NET microservices on AWS for healthcare claims and coverage data at Availity.</p>
     <div class="hero-meta">
         <a href="mailto:jacobmichaelstone@outlook.com">Email</a>
-        <a href="https://linkedin.com/in/jacobstone9554" target="_blank">LinkedIn</a>
-        <a href="https://github.com/jacob-stone9554" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/jacobstone9554" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/jacob-stone9554" target="_blank" rel="noopener">GitHub</a>
     </div>
 </section>
 
@@ -43,40 +43,47 @@
             <h3>Backend</h3>
             <div class="skill-tags">
                 <span class="tag">C#</span>
+                <span class="tag">.NET 10</span>
                 <span class="tag">ASP.NET Core</span>
+                <span class="tag">Microservices</span>
                 <span class="tag">REST APIs</span>
-                <span class="tag">Entity Framework</span>
-                <span class="tag">SQL</span>
-                <span class="tag">PostgreSQL</span>
+                <span class="tag">Entity Framework Core</span>
                 <span class="tag">SQL Server</span>
-                <span class="tag">LINQ</span>
-                <span class="tag">Async Programming</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">NuGet</span>
             </div>
         </div>
         <div class="skill-group">
             <h3>Cloud & DevOps</h3>
             <div class="skill-tags">
+                <span class="tag">AWS</span>
                 <span class="tag">Azure</span>
+                <span class="tag">Terraform</span>
                 <span class="tag">Docker</span>
-                <span class="tag">Containerization</span>
+                <span class="tag">Azure DevOps</span>
                 <span class="tag">Git</span>
+                <span class="tag">Splunk</span>
             </div>
         </div>
         <div class="skill-group">
-            <h3>Frontend</h3>
+            <h3>Systems & Languages</h3>
             <div class="skill-tags">
-                <span class="tag">JavaScript</span>
+                <span class="tag">C</span>
+                <span class="tag">POSIX</span>
+                <span class="tag">Python</span>
                 <span class="tag">TypeScript</span>
+                <span class="tag">JavaScript</span>
                 <span class="tag">React</span>
             </div>
         </div>
         <div class="skill-group">
-            <h3>Other</h3>
+            <h3>Security & Tooling</h3>
             <div class="skill-tags">
-                <span class="tag">Java</span>
-                <span class="tag">Dynamics 365</span>
-                <span class="tag">GraphQL</span>
-                <span class="tag">Shopify API</span>
+                <span class="tag">Authentication & Authorization</span>
+                <span class="tag">AES Encryption</span>
+                <span class="tag">Secrets Management</span>
+                <span class="tag">Veracode</span>
+                <span class="tag">AI-Assisted Development</span>
             </div>
         </div>
     </div>
@@ -86,15 +93,30 @@
 <section id="experience">
     <p class="section-label">Experience</p>
     <div class="exp-item reveal">
-        <div class="exp-date">Aug 2024 — Present</div>
+        <div class="exp-date">Apr 2026 — Present</div>
+        <div>
+            <p class="exp-company">Availity</p>
+            <p class="exp-title">Software Engineer II</p>
+            <ul class="exp-bullets">
+                <li>Led a type-safety migration of a shared claims NuGet library (~85 date fields across 28 files) from string to DateTime, shipping a major-version release adopted by 8 dependent microservices; found and fixed 7 integration bugs, eliminating a class of silent bad-date errors.</li>
+                <li>Designed a form-agnostic PDF generation framework in .NET 10 (layout, mapper, and writer layers; cross-platform font resolution) to replace a legacy COM/ActivePDF paper-claim pipeline.</li>
+                <li>Migrated a production service from a deprecated encryption implementation to a hardened AES-based encryption service, provisioning and rotating keys in AWS Secrets Manager.</li>
+                <li>Upgraded 11+ repositories to .NET 10 and remediated critical Veracode, authorization, and data-exposure findings across services.</li>
+                <li>Managed AWS infrastructure with Terraform, upgrading production RDS engine versions and moving database instances to Graviton4 (r8g) via zero-downtime Blue/Green deployments to reduce cost.</li>
+                <li>Migrated S3 malware scanning from Trend Micro to AWS GuardDuty Malware Protection.</li>
+                <li>Built Splunk anomaly alerting on request volume, error rate, and P95 latency for a major payer integration using baseline and z-score detection.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="exp-item reveal">
+        <div class="exp-date">Aug 2024 — Apr 2026</div>
         <div>
             <p class="exp-company">Woodcraft Supply</p>
             <p class="exp-title">Software Engineer, Backend</p>
             <ul class="exp-bullets">
                 <li>Designed and implemented a parallelized data processing service standardizing and validating 7M+ customer records within an enterprise ERP platform.</li>
-                <li>Developed system-to-system integrations supporting warehouse automation workflows, improving operational throughput across fulfillment processes.</li>
-                <li>Built and maintained backend integration and data ingestion services connecting internal ERP systems with third-party cloud providers (Shopify, Azure Storage) via REST and GraphQL APIs.</li>
-                <li>Wrote optimized queries across complex multi-table schemas in production environments with millions of records.</li>
+                <li>Built integration and data ingestion services connecting the ERP with third-party providers (Shopify, Azure Storage) via REST and GraphQL APIs, supporting warehouse automation and shipping cost analysis.</li>
+                <li>Migrated legacy X++ business logic from AX 2012 into a modern .NET CLI application, automating the end-to-end marketing mail file pipeline for 66,000+ catalog mailings per month, orchestrated via SQL Server stored procedures, PowerShell, and Windows Task Scheduler.</li>
             </ul>
         </div>
     </div>
@@ -103,15 +125,36 @@
 <!-- PROJECTS -->
 <section id="projects">
     <p class="section-label">Projects</p>
+    <div class="projects-list">
     <div class="project-card reveal">
         <div class="project-header">
-            <h2 class="project-name">Fitness Tracker API</h2>
+            <h2 class="project-name">MyShell</h2>
             <span class="project-status">In Progress</span>
         </div>
-        <p class="project-desc">
-            A RESTful ASP.NET Core Web API managing user accounts, workout sessions, and exercise data. Features JWT authentication, a normalized PostgreSQL schema with EF Core persistence, and Docker containerization via multi-stage builds. Built with dependency injection and layered architecture for modularity and testability.
-        </p>
-        <a class="project-link" href="https://github.com/jacob-stone9554/fitness-app" target="_blank">View on GitHub</a>
+        <p class="project-desc">A Unix shell written in C against POSIX APIs: command parsing and process management with fork, exec, and wait, unit-tested with Acutest.</p>
+        <a class="project-link" href="https://github.com/jacob-stone9554/MyShell" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+    <div class="project-card reveal">
+        <div class="project-header">
+            <h2 class="project-name">CLox</h2>
+        </div>
+        <p class="project-desc">A bytecode virtual machine for the Lox language, written in C following <em>Crafting Interpreters</em> Part II: scanner, single-pass compiler, and stack-based VM.</p>
+        <a class="project-link" href="https://github.com/jacob-stone9554/CLox" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+    <div class="project-card reveal">
+        <div class="project-header">
+            <h2 class="project-name">SentimentAnalyzer</h2>
+        </div>
+        <p class="project-desc">An ML.NET sentiment classifier served through Razor Pages: enter a food review and the trained model predicts whether it is positive or negative.</p>
+        <a class="project-link" href="https://github.com/jacob-stone9554/SentimentAnalyzer" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+    <div class="project-card reveal">
+        <div class="project-header">
+            <h2 class="project-name">Food Information App</h2>
+        </div>
+        <p class="project-desc">A Flutter client and FastAPI backend that fetch and display food data from the USDA FoodData Central API.</p>
+        <a class="project-link" href="https://github.com/jacob-stone9554/Food_Information_App" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
     </div>
 </section>
 
@@ -120,9 +163,19 @@
     <p class="section-label">Education & Certifications</p>
     <div class="edu-grid reveal">
         <div class="edu-item">
-            <p class="edu-label">Degree</p>
-            <p class="edu-name">Western Governor's University</p>
-            <p class="edu-detail">B.S. Software Engineering · Oct 2024 – Jan 2026</p>
+            <p class="edu-label">Degrees</p>
+            <div class="degree">
+                <p class="edu-name">Georgia Institute of Technology</p>
+                <p class="edu-detail">M.S. Computer Science (OMSCS), Computing Systems · Expected 2030</p>
+            </div>
+            <div class="degree">
+                <p class="edu-name">Western Governors University</p>
+                <p class="edu-detail">B.S. Software Engineering · Jan 2026</p>
+            </div>
+            <div class="degree">
+                <p class="edu-name">West Virginia University at Parkersburg</p>
+                <p class="edu-detail">A.A.S. Computer Science · May 2024</p>
+            </div>
         </div>
         <div class="edu-item">
             <p class="edu-label">Certifications</p>
@@ -133,6 +186,26 @@
             </div>
         </div>
     </div>
+</section>
+
+<!-- OUTSIDE WORK -->
+<section id="outside">
+    <p class="section-label">Outside Work</p>
+    <p class="outside-text reveal">When I'm not writing code, I'm usually training for the mountains: alpine climbing in the Cascades and ice climbing in Ouray, Colorado.</p>
+    <div class="outside-photos reveal">
+        <figure>
+            <img src="images/shuksan.jpg" alt="Jacob in a climbing helmet and harness on Mt. Shuksan, with Mt. Baker in the background" width="1000" height="1333" loading="lazy">
+            <figcaption>Mt. Shuksan, North Cascades</figcaption>
+        </figure>
+        <figure>
+            <img src="images/ice.jpg" alt="Jacob ice climbing a frozen waterfall on top rope" width="1000" height="1333" loading="lazy">
+            <figcaption>Ice climbing in Ouray, Colorado</figcaption>
+        </figure>
+    </div>
+    <figure class="outside-pano reveal">
+        <img src="images/rainier-pano.jpg" alt="Panorama of a glacier high camp on Mt. Rainier, with tents, a rocky ridge, and clouds below" width="2400" height="576" loading="lazy">
+        <figcaption>High camp on Mt. Rainier</figcaption>
+    </figure>
 </section>
 
 <!-- CONTACT -->
@@ -148,6 +221,6 @@
     <p class="footer-note">© 2026 Jacob Stone · Built with HTML, CSS & JS</p>
 </section>
 
-<script src="main.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

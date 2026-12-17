@@ -4,7 +4,7 @@
     --black: #0a0a0a;
     --off-black: #111111;
     --dark-gray: #1c1c1c;
-    --mid-gray: #5a5a5a;
+    --mid-gray: #8c8c8c;
     --light-gray: #b0b0b0;
     --off-white: #f5f4f0;
     --white: #ffffff;
@@ -307,6 +307,72 @@ section {
 .project-link:hover { color: var(--off-white); }
 .project-link::after { content: ' ↗'; }
 
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* ── OUTSIDE WORK ── */
+.outside-text {
+    max-width: 640px;
+    font-size: 1rem;
+    color: var(--light-gray);
+    line-height: 1.7;
+}
+
+.outside-photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    max-width: 1100px;
+    margin-top: 2.5rem;
+}
+
+.outside-photos figure {
+    border: 1px solid var(--line);
+    background: var(--off-black);
+}
+
+.outside-photos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.outside-photos figcaption {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid-gray);
+    padding: 0.85rem 1rem;
+}
+
+.outside-pano {
+    max-width: 1100px;
+    margin-top: 1.25rem;
+    border: 1px solid var(--line);
+    background: var(--off-black);
+}
+
+.outside-pano img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.outside-pano figcaption {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid-gray);
+    padding: 0.85rem 1rem;
+}
+
 /* ── EDUCATION & CERTS ── */
 .edu-grid {
     display: grid;
@@ -343,6 +409,10 @@ section {
 .edu-detail {
     font-size: 0.85rem;
     color: var(--light-gray);
+}
+
+.degree + .degree {
+    margin-top: 1.5rem;
 }
 
 .certs-list {
@@ -412,7 +482,7 @@ section {
     font-size: 0.65rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--dark-gray);
+    color: var(--mid-gray);
 }
 
 /* ── ANIMATIONS ── */
@@ -445,4 +515,6 @@ section {
     .edu-grid { grid-template-columns: 1fr; }
     .contact-inner { flex-direction: column; gap: 2rem; align-items: flex-start; }
     .contact-links { align-items: flex-start; }
+    .outside-photos { grid-template-columns: 1fr; }
+    .outside-pano img { height: 180px; object-fit: cover; object-position: 80% center; }
 }
